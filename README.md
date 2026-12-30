@@ -445,12 +445,12 @@ Every page was also opened in a headless browser for every role at five screen s
 
 ## 📄 License
 
-© 2026 Syed Ahmad Galib. All rights reserved.
+🔒 **Copyright © 2026 Syed Ahmad Galib. All rights reserved.**
 
-<div align="center">
+FoodLoop / FoodSphere AI is proprietary software, **not open-source**.
 
-<br />
+You may view the source code and run an unmodified copy locally for evaluation. Copying, modifying, distributing, hosting, or presenting this project as your own requires prior written permission.
 
-**Forecast it. Share it. Waste less.** 🥗
+📜 See the full terms in **[LICENSE.md](LICENSE.md)**.
 
-</div>
+✉️ [Request permission through GitHub Issues](https://github.com/Galib-272/foodloop/issues).
